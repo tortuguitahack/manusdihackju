@@ -1,0 +1,5 @@
+{
+  "name": "N8N Insight Pro",
+  "description": "A high-performance dashboard for monitoring n8n workflows, visualizing execution stats, and leveraging Gemini AI for optimization insights.",
+  "requestFramePermissions": []
+}
